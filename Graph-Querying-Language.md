@@ -85,6 +85,7 @@ node(X).p.aggregation1
  -- Integer and Real Features 
 
     Numerical aggregations such as sum, multiplication, max, min, ...
+## Filtering based on properties
  
 ## Example Combinations
 ```scala
