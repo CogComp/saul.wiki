@@ -1,9 +1,70 @@
-# Node collections
+Wiki page to document the syntax of the graph querying language. Most of these features will be unit tested in [GraphQueriesTest](https://github.com/IllinoisCogComp/saul/blob/master/saul-examples/src/test/scala/edu/illinois/cs/cogcomp/saulexamples/datamodel/GraphQueriesTest.scala).
 
-# Edge Queries
+## Node collections
 
-# Property Queries
+Definition:
+```scala
+val n = node[A]
+```
+Get all the instances of a node:
+```scala
+n()
+```
+To start querying using a custom collection:
+```scala
+val coll: Iterable[A] = ...
+n(coll)
+```
 
-# Filtering Queries
+## Edge Queries
 
-# Aggregation
+Definition:
+```scala
+val n2 = node[B]
+val e = edge(n,n2)
+```
+Get all neighbors of all instances of `n`:
+```scala
+n() ~> e
+```
+Get all neighbors of some of the instances of `n`:
+```scala
+n(coll) ~> e
+```
+Reverse Query, get all neighbors of all instances of `n2`:
+```scala
+n2() ~> -e
+```
+
+## Property Queries
+
+## Filtering Queries
+Filter the instances of a node:
+```scala
+def f: A => Boolean = ...
+n() filter f
+```
+Filter a collection of instances:
+```scala
+n(coll) filter f
+```
+
+## Aggregation
+
+## Example Combinations
+```scala
+val n1 = node[A]
+val n2 = node [B]
+val n3 = node[C]
+
+val e1 = edge(n1, n2)
+val e2 = edge(n2, n3)
+
+
+n1()
+n1() ~> e1 // = n2
+n1() ~> e1 ~> e2 // = n3
+
+n3() ~> -e2 // = n2
+n3() ~> -e2 ~> -e1 // = n1
+```
