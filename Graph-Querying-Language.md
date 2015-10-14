@@ -41,8 +41,8 @@ n2() ~> -e
 Definition: 
 ```scala
 val p1=property[A]{
-   x:A => property_sensor(x)
-}
+   x : A => property_sensor(x)
+   }
 ```
 Get the property of a specific instance `x`: 
 ```scala
