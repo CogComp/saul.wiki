@@ -87,6 +87,8 @@ node(X).p.aggregation1
     Numerical aggregations such as sum, multiplication, max, min, ...
 
 ## Filtering based on properties
+
+`node(n) filter (a logical expression over p)`
  
 ## Example Combinations
 ```scala
