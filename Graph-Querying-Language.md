@@ -80,6 +80,7 @@ node(X).p.aggregation1
 
  -- Features with nominal values
     String aggregations, mainly concatenation
+
  -- Integer and Real Features 
     Numerical aggregations such as sum, multiplication, max, min, ...
  
