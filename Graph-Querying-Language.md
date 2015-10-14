@@ -38,6 +38,14 @@ n2() ~> -e
 
 ## Property Queries
 
+Definition: 
+```scala
+val p1=property[A]
+```
+Get the property of a specific instance `x`: 
+```scala
+p1(x)
+```
 ## Filtering Queries
 Filter the instances of a node:
 ```scala
