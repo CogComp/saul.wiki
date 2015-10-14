@@ -48,6 +48,10 @@ Filter a collection of instances:
 ```scala
 n(coll) filter f
 ```
+Noe that this is different from `n.filter(f)` or `coll.filter(f)` since you can continue the graph query:
+```scala
+n(coll) filter f ~> e
+```
 
 ## Aggregation
 
