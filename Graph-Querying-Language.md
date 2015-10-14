@@ -40,19 +40,20 @@ n2() ~> -e
 
 Definition: 
 ```scala
-val p1=property[A]{
+val p=property[A]{
    x : A => property_sensor(x)
    }
 ```
 Get the property of a specific instance `x`: 
 ```scala
-p1(x)
+p(x)
 ```
 It would be nicer if we can have: 
-x.p1
+x.p
+
 Composed properties: 
 ```scala
-node1(x) ~> edge1 ~>edge2 px
+n(x) ~> edge1 ~>edge2 p
 ```
 Properties have a core which is a basic data type `b`, such as String, Int, etc or an `Iterable[b]`.  
 ## Filtering Queries
