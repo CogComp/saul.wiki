@@ -48,6 +48,13 @@ Get the property of a specific instance `x`:
 ```scala
 p1(x)
 ```
+It would be nicer if we can have: 
+x.p1
+Composed properties: 
+```scala
+node1(x) ~> edge1 ~>edge2 px
+```
+Properties have a core which is a basic data type `b`, such as String, Int, etc or an `Iterable[b]`.  
 ## Filtering Queries
 Filter the instances of a node:
 ```scala
@@ -64,7 +71,17 @@ n(coll) filter f ~> e
 ```
 
 ## Aggregation
+- Applying a property `p` on a set of instances `X`: 
+```scala
+node(X).p.aggregation1
+```
+- Aggregation functions: 
 
+ -- Features with nominal values
+    String aggregations, mainly concatenation
+ -- Integer and Real Features 
+    Numerical aggregations such as sum, multiplication, max, min, ...
+ 
 ## Example Combinations
 ```scala
 val n1 = node[A]
