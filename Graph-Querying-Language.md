@@ -49,9 +49,10 @@ Get the property of a specific instance `x`:
 p(x)
 ```
 It would be nicer if we can have: 
-x.p
+`x.p`
 
-Composed properties: 
+and 
+
 ```scala
 n(x) ~> edge1 ~>edge2 p
 ```
