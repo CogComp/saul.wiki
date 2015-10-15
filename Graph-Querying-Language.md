@@ -89,6 +89,9 @@ node(X).p.aggregation1
 ## Filtering based on properties
 
 `node(n) filter (a logical expression over p)`
+
+This implies we need to implement the following functions for properties: 
+equality of one property with a value, equality of two properties, p.contains(x), etc. This seems to be trivial to do or even simply granted by Scala for the most cases because the properties return basic types or collections of them. 
  
 ## Example Combinations
 ```scala
