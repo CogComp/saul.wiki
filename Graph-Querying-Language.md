@@ -56,7 +56,10 @@ and
 ```scala
 n(x) ~> edge1 ~>edge2 p
 ```
-Properties have a core which is a basic data type `b`, such as String, Int, etc or an `Iterable[b]`.  
+which provides a collection of all `p` property values of all nodes that we get after `edge2`.
+Properties have a core which is a basic data type `b`, such as `String`, `Int`, etc or an `Iterable[b]`. 
+So property functions should be able to be applied on single  instances or a set of instances.
+
 ## Filtering Queries
 Filter the instances of a node:
 ```scala
@@ -67,7 +70,7 @@ Filter a collection of instances:
 ```scala
 n(coll) filter f
 ```
-Noe that this is different from `n.filter(f)` or `coll.filter(f)` since you can continue the graph query:
+Note that this is different from `n.filter(f)` or `coll.filter(f)` since you can continue the graph query:
 ```scala
 n(coll) filter f ~> e
 ```
@@ -110,4 +113,30 @@ n1() ~> e1 ~> e2 // = n3
 
 n3() ~> -e2 // = n2
 n3() ~> -e2 ~> -e1 // = n1
+```
+##More contextual queries
+
+ getting neighbors of a node
+   ```scala 
+     n1(a)~>*
+   ```
+getting neighbors of a node within a specific distance: 
+
+```scala
+   n1(a)~>e(2)
+   n1(a)~>e(-2,2)
+
+```
+ getting the properties of the neighbors:
+
+```scala
+n(a)~>e(2).p
+n(a)~>e(-2,2).p.aggregate
+
+```
+
+finding path between to node(instances)
+
+```scala
+n1(a).path(n2(b))
 ```
