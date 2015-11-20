@@ -2,7 +2,7 @@
 ### On data model and feature extraction 
 *DeLBP ( a Demo session)
 
-*Submit to TACL-software (Jan 1st) : We have not decided about it, we are not sure if such a software woul be accepted.  
+*Submit to TACL-software (Jan 1st) : We have not decided about it, we are not sure if such a software would be accepted.  
 
 *Release (March): The full feature extraction and designing basic learning models + NLP pipelines in
 tasks: SRL, POS, ACE.
