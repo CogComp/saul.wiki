@@ -4,7 +4,8 @@
 *Submit to TACL-software (Jan 1st) : We have not decided about it, we are not sure if such a software woul be accepted.  
 *Release (March): The full feature extraction and designing basic learning models + NLP pipelines in
 tasks: SRL, POS, ACE.
-*Applications for join learning? => IJCAI (Feb 2nd) and ACL-long (March 18)
-*Saul : submit a long version to a Journal (June)
-*Release (July)
-*Submission to a computational biology venue (KnowEng app when?)
+## Applications for join learning 
+*IJCAI (Feb 2nd) and ACL-long (March 18)
+## Saul long version for a Journal (June)
+## Release (July)
+## Submission to a computational biology venue (KnowEng app when?)
