@@ -1,7 +1,7 @@
  Gurobi setup before `sbt run`: 
 
  `
- export GUROBI_HOME="/home/ec2-user/gurobi604/linux64/"
+ export GUROBI_HOME="/home/ec2-user/gurobi604/linux64"
 
   export PATH="${PATH}:${GUROBI_HOME}/bin"
 
