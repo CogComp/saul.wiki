@@ -9,3 +9,6 @@ Sometimes the .sbt_config file isn't set when it is installed OR the defaults ju
 2. (Mac OSX) Create a file at **~/.sbt_config** and paste the contents:
 ``` SBT_OPTS="-XX:+CMSClassUnloadingEnabled -XX:+UseConcMarkSweepGC -Xms1024m -Xmx2G -Xss256m -XX:MaxPermSize=4G" ```
 3. Start up SBT using the command **sbt -mem 4000 run**  
+
+## Take care of the Scope of variables in Constraint Declarations
+ //TOExplain
