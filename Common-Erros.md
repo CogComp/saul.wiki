@@ -12,3 +12,5 @@ Sometimes the .sbt_config file isn't set when it is installed OR the defaults ju
 
 ## Take care of the Scope of variables in Constraint Declarations
  //TOExplain
+##Take care of the default keys of objects when populating the graph.
+ Make sure if the default `hashcode()`is what you want to be used as the unique key of the objects otherwise define your own costume key function when declaring nodes of the graph. 
