@@ -3,7 +3,7 @@ After spinning up the server, go to localhost:9000 through any web browser.
 The left panel is the code editor.
 The right panel is the graph visualization and result display window.
 
-All files in the editor's filenames should be the same as their class name.
+1. All files in the editor's filenames should be the same as their class name.
 For example,
 <pre> 
 class testModel extends DataModel{
@@ -12,6 +12,9 @@ class testModel extends DataModel{
 </pre>
 This file's filename should be testModel.scala or testModel.java
 
+2. All files should have the same package name. If there is only one file, the package name is not required.
+
+3. All import statements must be included as usual.
 ***
 There are three running options: Compile, Populate and Run.
 
