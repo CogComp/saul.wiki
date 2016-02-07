@@ -55,6 +55,8 @@ object testModel extends DataModel {
     }
 }
 </pre>
+![](http://imgur.com/WjsYfYT)
+
 ***
 
 Graph Query methods
