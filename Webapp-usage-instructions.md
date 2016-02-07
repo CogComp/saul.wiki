@@ -1,0 +1,57 @@
+After spinning up the server, go to localhost:9000 through any web browser.
+
+The left panel is the code editor.
+The right panel is the graph visualization and result display window.
+
+All files in the editor's filenames should be the same as their class name.
+For example,
+<pre> 
+class testModel extends DataModel{
+   ...
+}
+</pre>
+This file's filename should be testModel.scala or testModel.java
+
+***
+There are three running options: Compile, Populate and Run.
+
+**Compile:**
+-requires a subclass of DataModel presents in editor
+
+Will generate the schema graph of the datamodel.
+
+**Populate**
+-requires a subclass of DataModel presents in editor
+-requires main method(main(args : Array[String]): Unit) presents in editor
+
+Will generate a populated graph of the trained datamodel.
+
+**Run**
+-requires main method(main(args : Array[String]): Unit) presents in editor
+
+Will print the output of the program.
+
+Example toy code:
+<pre>
+package test
+
+import edu.illinois.cs.cogcomp.saul.datamodel.DataModel
+
+object testModel extends DataModel {
+
+    val firstNames = node[String]
+    val lastNames = node[String]
+    val name = edge(firstNames,lastNames)
+    val prefix = property(firstNames,"prefix")((s: String) => s.charAt(1).toString)
+    val prefix2 = property(firstNames,"prefix")((s: String) => s.charAt(0).toString)
+    
+    def main(args : Array[String]): Unit ={
+        firstNames.populate(Seq("Dave","John","Mark","Michael"))
+        lastNames.populate(Seq("Dell","Jacobs","Maron","Mario"))
+        name.populateWith(_.charAt(0) == _.charAt(0))
+    }
+}
+</pre>
+***
+
+Graph Query methods
