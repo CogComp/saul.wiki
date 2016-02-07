@@ -55,7 +55,8 @@ object testModel extends DataModel {
     }
 }
 </pre>
-![a](http://imgur.com/WjsYfYT)
+
+Result for above example: [http://imgur.com/WjsYfYT](http://imgur.com/WjsYfYT)
 
 ***
 
