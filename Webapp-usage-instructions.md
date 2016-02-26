@@ -1,5 +1,7 @@
 After spinning up the server, go to localhost:9000 through any web browser.
 
+There will be a new user guidance for showing how to use saulWebapp. Following the conversations on the webpage will lead you through every step of using the webapp. Click X or cancel to exit the tutorial.
+
 The left panel is the code editor.
 The right panel is the graph visualization and result display window.
 
