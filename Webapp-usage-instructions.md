@@ -37,7 +37,7 @@ Will generate a populated graph of the trained datamodel.
 Will print the output of the program.
 
 Example toy code:
-<pre>
+```scala
 package test
 
 import edu.illinois.cs.cogcomp.saul.datamodel.DataModel
@@ -56,7 +56,7 @@ object testModel extends DataModel {
         name.populateWith(_.charAt(0) == _.charAt(0))
     }
 }
-</pre>
+```
 
 Result for above example: [http://imgur.com/WjsYfYT](http://imgur.com/WjsYfYT)
 
