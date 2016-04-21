@@ -3,3 +3,5 @@ Papers
 1. [A review of Relational Machine Learning for Knowledge Graphs](http://arxiv.org/abs/1503.00759). This gives ideas how to describe the application of Saul graph for the popular notion of knowledge graphs.   
 2. [KeLP: a Kernel-based Learning Platform for Natural Language Processing](http://www.aclweb.org/anthology/P15-4004).  This gives a good example for how to write a paper about feature extraction library that facilitates machine learning. 
 3. [SystemT: A Declarative Information Extraction System](http://aclweb.org/anthology/P/P11/P11-4019.pdf?cm_mc_uid=92843218050114151457236&cm_mc_sid_50200000=1445881833)  
+4. [An Algebraic Approach to Rule-Based
+Information Extraction](http://researcher.watson.ibm.com/researcher/files/us-yunyaoli/icde2008-SystemT-optimizer.pdf), related to 3.
