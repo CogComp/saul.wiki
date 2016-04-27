@@ -52,4 +52,4 @@ You should never use any of these, unless you really need it.
 
 ## Style guidelines 
 
-[Here](https://github.com/databricks/scala-style-guide#naming-convention) is a widely followed styling guidelines. 
+[Here](https://github.com/databricks/scala-style-guide) is a widely followed styling guidelines. 
