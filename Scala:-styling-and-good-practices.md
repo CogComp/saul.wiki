@@ -49,3 +49,7 @@ You should never use any of these, unless you really need it.
         List("Jack", "James", "Johny").iterator.zipWithIndex.toMap
 
 4.  Do not depend on the scalaz library.  It offers category theory programming abstractions.  In practice it will prevent anyone else from being able to touch your code.
+
+## Style guidelines 
+
+[Here](https://github.com/databricks/scala-style-guide#naming-convention) is a widely followed styling guidelines. 
