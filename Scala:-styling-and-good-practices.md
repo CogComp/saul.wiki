@@ -46,6 +46,6 @@ You should never use any of these, unless you really need it.
 
 3.  Collections views.  These aimed to provide a lazy method of chaining collection operations.  In practice they have a number of edge cases.  To avoid intermediate collections, use `iterator` instead.
 
-        List("Michael", "Mark", "Jesse").iterator.zipWithIndex.toMap
+        List("Jack", "James", "Johny").iterator.zipWithIndex.toMap
 
 4.  Do not depend on the scalaz library.  It offers category theory programming abstractions.  In practice it will prevent anyone else from being able to touch your code.
