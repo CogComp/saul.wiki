@@ -6,3 +6,5 @@ Papers ( related to data model and scalability)
 4. [An Algebraic Approach to Rule-Based
 Information Extraction](http://researcher.watson.ibm.com/researcher/files/us-yunyaoli/icde2008-SystemT-optimizer.pdf), related to 3.
 5. [GraphX: Graph Processing in a Distributed Dataflow Framework](https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-gonzalez.pdf)
+6. [TOKENSREGEX: Defining cascaded regular expressions over tokens](http://nlp.stanford.edu/pubs/tokensregex-tr-2014.pdf). There are several works related to pattern matching and text processing, in Saul we basically can do those kind of processes using Saul's query language with our predefined NLP data model which contains NLP sensors and annotators.
+ 
