@@ -9,3 +9,10 @@
 
   export GRB_LICENSE_FILE="/home/ec2-user/gurobi.lic" 
 `
+## Deploy to m2 repository 
+Deploying with a new version name while changing the version name in all project modules
+
+```scala 
+mvn versions:set -DnewVersion=1.0.3-SNAPSHOT
+mvn install
+```
