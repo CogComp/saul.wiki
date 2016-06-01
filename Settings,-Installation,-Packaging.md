@@ -25,7 +25,7 @@ For each task that is accomplished as a part of Saul examples make a jar file of
 jar cf jar-file input-file(s)
 
 ```
-Then deploy the jar file to cogcomp repo such that it can be used as dependency later when we need to use the pre trained models, 
+Then deploy the jar file to cogcomp repo such that it can be used as a dependency later when we need to use the pre trained models, 
 ```scala
 Instructions using sbt
 ```  
