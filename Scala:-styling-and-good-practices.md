@@ -20,7 +20,7 @@ Imports should be organized as follows.  There are three categories, and each ca
 
 Here is an example.
 
-```
+```scala 
 import edu.illinois.cs.cogcomp.{ View, TextAnnotation }
 
 import com.typesafe.config.ConfigFactory
