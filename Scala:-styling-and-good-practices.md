@@ -55,7 +55,7 @@ You should never use any of these, unless you really need it.
 [Here](https://github.com/databricks/scala-style-guide) is a widely followed styling guidelines. 
 
 
-## Use `Seq`, instead of `List`, unless you have a reason to otherwise 
+## Use `Seq`, unless you have a reason to otherwise 
 It is not recommended that methods be defined to take `List` arguments or return `List` values. Instead, use `Seq`, so that an instance of any subtype of `Seq` can be used, including `List` and `Vector`. `Seq` represents collections that have a sequential ordering. We can use the apply method to index into the collection by its ordering. If the order in which things are placed into a collections is important and duplicates should be allowed, then the `Seq` trait should be required. `Seq` tends to be used frequently in abstract methods when the algorithms are usually targeted at one of its two subclasses.
 
 For completeness here is the type hierarchy in Scala: 
