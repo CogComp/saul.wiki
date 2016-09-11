@@ -43,7 +43,7 @@ artifact=NAME_OF_ARTIFACT
 where `NAME_OF_YOUR_JAR_FILE` is name of your java file (e.g. `my-models.jar`), `NAME_OF_ARTIFACT` is the name of the artifacts (e.g `saul-pos-tagger-models`), and `VERSION` is the version number (e.g. `version=1`). 
 After doing this you should be able to your jar files under [this folder](cogcomp.cs.illinois.edu/m2repo/edu/illinois/cs/cogcomp/). If it is not there, it might be due to permission issue, in which case you can log into biblo and go to `/mounts/bilbo/disks/0/www/cogcomp/html/m2repo/edu/illinois/cs/cogcomp/` and fix it. 
 
-** Step 3:** Add your jar file as a dependency in your project. 
+**Step 3:** Add your jar file as a dependency in your project. 
 For example: 
 ```scala 
 "edu.illinois.cs.cogcomp" % "saul-pos-tagger-models" % "1.0",
