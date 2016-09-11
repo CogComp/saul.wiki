@@ -1,4 +1,3 @@
-## Deploy to m2 repository 
 ### Dependency projects
 This is for deploying a maven project with a new version while changing the version name in all project modules for example to `1.0.3-SNAPSHOT`. This is useful for testing the underlying maven projects such as lbjava which are not a module of our multi project but we often need to work on them/change them.  
 
